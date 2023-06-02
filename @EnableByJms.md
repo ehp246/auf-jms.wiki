@@ -7,3 +7,5 @@ class ClientApplication {
     }
 }
 ```
+
+# Session
