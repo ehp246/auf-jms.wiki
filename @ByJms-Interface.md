@@ -2,7 +2,7 @@
 
 E.g., for an interface declared as below
 ```java
-@ByJms(value = @To("${app.task.inbox}"), properties = { "appName", "AufJms", "appVersion", ${app.version}" })
+@ByJms(value = @To("${app.task.inbox}"), properties = { "appName", "AufJms", "appVersion", "${app.version}" })
 public interface TaskInbox {
     void runJob(Job job);
 }
