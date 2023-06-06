@@ -23,12 +23,13 @@ To provide an application value, see `@OfCorrelationId`.
 # Properties
 The message has two custom properties, i.e., `AppName` and `AppVersion`.
 
-To specify custom message properties dynamically, see `@OfProperty
+To specify custom message properties dynamically, see `@OfProperty`.
+
 # Message Type and Body
-The message is of `TextMessage` This can not be changed. The body is the JSON string of `Job` argument.
+The message is of `TextMessage`. This can not be changed. The body is the JSON string of `Job` argument.
 
 # Return
-`void` return type specifies there is no reply expected. 
+`void` return type specifies there is no reply expected. The invocation returns immediately after the message is sent.
 
 See [Request and Reply Pattern](Request-and-Reply-Pattern.md) for information on request/reply pattern.
 
@@ -36,4 +37,4 @@ See [Request and Reply Pattern](Request-and-Reply-Pattern.md) for information on
 The library creates JMS producers used to send the messages by `jakarta.jms.ConnectionFactory.createContext()`. The session will be non-transacted.
 
 # Request and Reply Pattern
-By default, the `@ByJms` interfaces send messages out without expecting a reply. To implement synchronous request/reply pattern, see [Request and Reply Pattern](Request-and-Reply-Pattern.md).
+By default, the `@ByJms` interfaces send messages out without expecting a synchronous reply. To implement synchronous request/reply pattern, see [Request and Reply Pattern](Request-and-Reply-Pattern.md).
