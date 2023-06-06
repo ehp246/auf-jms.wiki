@@ -37,4 +37,4 @@ See [Request and Reply Pattern](Request-and-Reply-Pattern.md) for information on
 The library creates JMS producers used to send the messages by `jakarta.jms.ConnectionFactory.createContext()`. The session will be non-transacted.
 
 # Request and Reply Pattern
-By default, the `@ByJms` interfaces send messages out without expecting a synchronous reply. To implement synchronous request/reply pattern, see [Request and Reply Pattern](Request-and-Reply-Pattern.md).
+By default, the `@ByJms` interfaces send messages out without expecting a synchronous reply. To implement synchronous request/reply pattern, see [Request and Reply Pattern](Request-and-Reply-Pattern).
