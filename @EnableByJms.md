@@ -10,4 +10,4 @@ class ClientApplication {
 }
 ```
 
-The configurations specified by this annotation, e.g., TTL and Delay, apply to the application globally unless overridden by a higher-priority source.
+The configurations specified by this annotation, e.g., TTL and Delay, apply to all `@ByJms` interfaces in the application unless overridden by interface-local configuration.
