@@ -31,7 +31,7 @@ The message is of `TextMessage`. This can not be changed. The body is the JSON s
 # Return
 `void` return type specifies there is no reply expected. The invocation returns immediately after the message is sent.
 
-See [Request and Reply Pattern](Request-and-Reply-Pattern.md) for information on request/reply pattern.
+See [Request and Reply Pattern](Request-and-Reply-Pattern) for information on request/reply pattern.
 
 # Transaction
 The library creates JMS producers used to send the messages by `jakarta.jms.ConnectionFactory.createContext()`. The session will be non-transacted.
