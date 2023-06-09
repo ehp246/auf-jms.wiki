@@ -38,3 +38,7 @@ The library creates JMS producers used to send the messages by `jakarta.jms.Conn
 
 # Request and Reply Pattern
 By default, the `@ByJms` interfaces send messages out without expecting a synchronous reply. To implement synchronous request/reply pattern, see [Request and Reply Pattern](Request-and-Reply-Pattern).
+
+# Serialization to JSON
+## Parameter Type
+## `@JsonView`
