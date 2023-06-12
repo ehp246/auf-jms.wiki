@@ -20,7 +20,7 @@ The Correlation Id header is set to a random `UUID` in string automatically.
 
 To provide an application value, see `@OfCorrelationId`.
  
-#Custome  Properties
+# Custom Properties
 The message has two static custom properties, i.e., `AppName` and `AppVersion`.
 
 To specify custom message properties dynamically, see `@OfProperty`.
