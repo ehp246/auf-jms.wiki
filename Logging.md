@@ -1,7 +1,7 @@
 # Internal
-Logging inside of Auf REST is implemented on Log4j 2 API.
+Logging inside of Auf JMS is implemented on Log4j 2 API.
 
-Most internal logging is done at Debug/Trace level.
+Most internal logging is set at Debug/Trace level.
 
 The following is an sample configuration:
 ```xml
